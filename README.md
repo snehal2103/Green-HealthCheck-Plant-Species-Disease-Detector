@@ -93,5 +93,3 @@ streamlit run app.py
 ## 👩‍💻 Author
 
 **Snehal Tripathi**
-
-[GitHub](https://github.com/snehal2103) · [Portfolio](https://snehal2103.github.io/portfolio/)
